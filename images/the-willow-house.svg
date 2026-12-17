@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="Inter, Arial, sans-serif">
+  <rect width="800" height="600" fill="#121212"/>
+  <!-- laptop -->
+  <rect x="90" y="80" width="620" height="400" rx="16" fill="#262626" stroke="#3a3a3a"/>
+  <rect x="104" y="94" width="592" height="372" rx="6" fill="#ffffff"/>
+  <path d="M40 486h720l-30 34H70z" fill="#303030"/>
+  <rect x="340" y="486" width="120" height="8" rx="4" fill="#444"/>
+  <!-- site nav -->
+  <rect x="104" y="94" width="592" height="40" fill="#f3efe8"/>
+  <text x="124" y="119" font-size="15" font-weight="700" fill="#2d3a2e" letter-spacing="1">THE WILLOW HOUSE</text>
+  <g fill="#6b6b6b" font-size="10"><text x="440" y="118">Rooms</text><text x="486" y="118">Dining</text><text x="532" y="118">Gardens</text></g>
+  <rect x="600" y="104" width="80" height="22" rx="4" fill="#2d3a2e"/>
+  <text x="640" y="119" font-size="10" fill="#fff" text-anchor="middle" font-weight="600">Book now</text>
+  <!-- hero -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9d6c4"/><stop offset="1" stop-color="#8fa58a"/></linearGradient>
+  </defs>
+  <rect x="104" y="134" width="592" height="196" fill="url(#sky)"/>
+  <path d="M104 290c80-40 160-30 240-10s180 20 352-30v80H104z" fill="#6f8a6a"/>
+  <path d="M520 300v-60c0-26 22-48 48-48s48 22 48 48v60" fill="none" stroke="#4b5f48" stroke-width="3"/>
+  <g stroke="#4b5f48" stroke-width="2" fill="none" opacity=".8">
+    <path d="M568 196c-10 30-30 50-50 90M568 196c4 34 10 60 26 96M568 196c18 26 34 56 40 98"/>
+  </g>
+  <text x="140" y="214" font-size="28" font-weight="700" fill="#ffffff">A quiet escape in</text>
+  <text x="140" y="248" font-size="28" font-weight="700" fill="#ffffff">the countryside</text>
+  <rect x="140" y="266" width="110" height="28" rx="5" fill="#ffffff"/>
+  <text x="195" y="285" font-size="11" fill="#2d3a2e" text-anchor="middle" font-weight="600">Book your stay</text>
+  <!-- room cards -->
+  <g>
+    <rect x="124" y="348" width="174" height="100" rx="6" fill="#f3efe8"/>
+    <rect x="124" y="348" width="174" height="60" rx="6" fill="#d8cfc0"/>
+    <text x="134" y="428" font-size="11" font-weight="600" fill="#2d3a2e">Garden Room</text>
+    <text x="134" y="441" font-size="9" fill="#6b6b6b">From £145 / night</text>
+    <rect x="313" y="348" width="174" height="100" rx="6" fill="#f3efe8"/>
+    <rect x="313" y="348" width="174" height="60" rx="6" fill="#c8d1c2"/>
+    <text x="323" y="428" font-size="11" font-weight="600" fill="#2d3a2e">Willow Suite</text>
+    <text x="323" y="441" font-size="9" fill="#6b6b6b">From £210 / night</text>
+    <rect x="502" y="348" width="174" height="100" rx="6" fill="#f3efe8"/>
+    <rect x="502" y="348" width="174" height="60" rx="6" fill="#e0d6c6"/>
+    <text x="512" y="428" font-size="11" font-weight="600" fill="#2d3a2e">Breakfast &amp; Dining</text>
+    <text x="512" y="441" font-size="9" fill="#6b6b6b">Locally sourced</text>
+  </g>
+</svg>

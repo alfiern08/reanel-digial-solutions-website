@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="Inter, Arial, sans-serif">
+  <rect width="800" height="600" fill="#121212"/>
+  <!-- laptop -->
+  <rect x="90" y="80" width="620" height="400" rx="16" fill="#262626" stroke="#3a3a3a"/>
+  <rect x="104" y="94" width="592" height="372" rx="6" fill="#ffffff"/>
+  <path d="M40 486h720l-30 34H70z" fill="#303030"/>
+  <rect x="340" y="486" width="120" height="8" rx="4" fill="#444"/>
+  <!-- nav -->
+  <rect x="104" y="94" width="592" height="40" fill="#0f2742"/>
+  <path d="M124 122l10-10 10 10v6h-20z" fill="#ffffff"/>
+  <text x="152" y="120" font-size="14" font-weight="700" fill="#ffffff">Haven Property Group</text>
+  <g fill="#c7d3e0" font-size="10"><text x="430" y="118">Buy</text><text x="462" y="118">Rent</text><text x="498" y="118">Sell</text><text x="530" y="118">About</text></g>
+  <rect x="588" y="104" width="92" height="22" rx="4" fill="#ffffff"/>
+  <text x="634" y="119" font-size="10" fill="#0f2742" text-anchor="middle" font-weight="600">Free valuation</text>
+  <!-- hero -->
+  <rect x="104" y="134" width="592" height="170" fill="#1d3b5e"/>
+  <g fill="#2b4d75">
+    <rect x="470" y="200" width="70" height="104"/><rect x="550" y="170" width="60" height="134"/><rect x="620" y="215" width="76" height="89"/>
+  </g>
+  <g fill="#3f6592">
+    <rect x="482" y="214" width="12" height="12"/><rect x="510" y="214" width="12" height="12"/><rect x="482" y="240" width="12" height="12"/><rect x="510" y="240" width="12" height="12"/>
+    <rect x="562" y="186" width="12" height="12"/><rect x="586" y="186" width="12" height="12"/><rect x="562" y="212" width="12" height="12"/><rect x="586" y="212" width="12" height="12"/>
+  </g>
+  <text x="132" y="190" font-size="26" font-weight="700" fill="#ffffff">Find your next home</text>
+  <text x="132" y="214" font-size="12" fill="#c7d3e0">Local experts in sales and lettings</text>
+  <rect x="132" y="232" width="300" height="38" rx="6" fill="#ffffff"/>
+  <text x="146" y="256" font-size="11" fill="#6b6b6b">Search by town or postcode…</text>
+  <rect x="362" y="238" width="64" height="26" rx="4" fill="#0f2742"/>
+  <text x="394" y="255" font-size="10" fill="#fff" text-anchor="middle" font-weight="600">Search</text>
+  <!-- listings -->
+  <text x="124" y="330" font-size="13" font-weight="700" fill="#0f2742">Featured properties</text>
+  <g>
+    <rect x="124" y="342" width="174" height="108" rx="6" fill="#f2f5f8" stroke="#e1e7ee"/>
+    <rect x="124" y="342" width="174" height="60" rx="6" fill="#b9c7d6"/>
+    <text x="134" y="422" font-size="12" font-weight="700" fill="#0f2742">£325,000</text>
+    <text x="134" y="438" font-size="9" fill="#6b6b6b">3 bed semi-detached</text>
+    <rect x="313" y="342" width="174" height="108" rx="6" fill="#f2f5f8" stroke="#e1e7ee"/>
+    <rect x="313" y="342" width="174" height="60" rx="6" fill="#a9bacb"/>
+    <text x="323" y="422" font-size="12" font-weight="700" fill="#0f2742">£1,150 pcm</text>
+    <text x="323" y="438" font-size="9" fill="#6b6b6b">2 bed apartment</text>
+    <rect x="502" y="342" width="174" height="108" rx="6" fill="#f2f5f8" stroke="#e1e7ee"/>
+    <rect x="502" y="342" width="174" height="60" rx="6" fill="#c4d0dc"/>
+    <text x="512" y="422" font-size="12" font-weight="700" fill="#0f2742">£475,000</text>
+    <text x="512" y="438" font-size="9" fill="#6b6b6b">4 bed detached</text>
+  </g>
+</svg>

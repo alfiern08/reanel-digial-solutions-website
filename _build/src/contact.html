@@ -1,0 +1,106 @@
+<!--TITLE: Contact Us | Free SEO & GEO Audit in Harrogate | Reanel Digital-->
+<!--DESC: Contact Reanel Digital Solutions in Harrogate. Request a free SEO and GEO audit or ask about a new website. We reply within one working day.-->
+<!--URL:contact.html-->
+<!--SCHEMA:,
+      {
+        "@type": "ContactPage",
+        "name": "Contact Reanel Digital Solutions",
+        "url": "https://www.reanel.co.uk/contact.html",
+        "about": { "@id": "https://www.reanel.co.uk/#organization" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.reanel.co.uk/" },
+          { "@type": "ListItem", "position": 2, "name": "Contact", "item": "https://www.reanel.co.uk/contact.html" }
+        ]
+      }-->
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <ol><li><a href="index.html">Home</a></li><li aria-current="page">Contact</li></ol>
+        </nav>
+        <h1>Let’s talk about<br><span class="dim">getting you found.</span></h1>
+        <p class="lead">Tell us a little about your business and what you’re looking for. We’ll get back to you within one working day.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split split--top">
+        <div class="form-card reveal">
+          <h2 style="font-size:1.5rem">Send us a message</h2>
+          <p class="muted">Fields marked <span aria-hidden="true">*</span><span class="visually-hidden">with an asterisk</span> are required.</p>
+          <form id="contact-form" action="https://formspree.io/f/xaejbzbz" method="POST" novalidate>
+            <input type="hidden" name="_subject" value="New enquiry from reanel.co.uk">
+            <div class="hp" aria-hidden="true"><label for="_gotcha">Leave this field empty</label><input type="text" id="_gotcha" name="_gotcha" tabindex="-1" autocomplete="off"></div>
+            <div class="form-grid">
+              <div class="field">
+                <label for="name">Your name <span class="req" aria-hidden="true">*</span></label>
+                <input id="name" name="name" type="text" autocomplete="name" required>
+              </div>
+              <div class="field">
+                <label for="email">Email address <span class="req" aria-hidden="true">*</span></label>
+                <input id="email" name="email" type="email" autocomplete="email" inputmode="email" required>
+              </div>
+              <div class="field">
+                <label for="business">Business name</label>
+                <input id="business" name="business" type="text" autocomplete="organization">
+              </div>
+              <div class="field">
+                <label for="website">Website URL</label>
+                <input id="website" name="website" type="url" autocomplete="url" inputmode="url" placeholder="https://" aria-describedby="website-hint">
+                <p class="hint" id="website-hint">Leave blank if you don’t have one yet.</p>
+              </div>
+              <div class="field full">
+                <label for="service">Service interested in <span class="req" aria-hidden="true">*</span></label>
+                <select id="service" name="service" required>
+                  <option value="">Please choose…</option>
+                  <option value="free-audit">Free SEO &amp; GEO audit</option>
+                  <option value="seo-audit">Basic SEO Audit + Implementation (£200)</option>
+                  <option value="seo-geo-audit">Basic SEO &amp; GEO Audit + Implementation (£350)</option>
+                  <option value="seo-monthly">Basic SEO Monthly Maintenance (£200/month)</option>
+                  <option value="seo-geo-monthly">Basic SEO &amp; GEO Monthly Maintenance (£350/month)</option>
+                  <option value="website">5-Page Website (£500–£1,000)</option>
+                  <option value="hosting">Domain &amp; Hosting (£40/month)</option>
+                  <option value="not-sure">Not sure yet</option>
+                </select>
+              </div>
+              <div class="field full">
+                <label for="message">Message <span class="req" aria-hidden="true">*</span></label>
+                <textarea id="message" name="message" rows="6" required></textarea>
+              </div>
+              <div class="full">
+                <button class="btn btn--block" type="submit">Send message</button>
+                <p class="form-privacy">We’ll only use your details to reply to your enquiry. See our <a href="privacy-policy.html">privacy policy</a>.</p>
+              </div>
+            </div>
+            <p class="form-status" id="form-status" role="status" aria-live="polite" tabindex="-1"></p>
+          </form>
+        </div>
+
+        <aside class="contact-aside" aria-label="Free audit and contact details">
+          <div class="card card--dark reveal" id="audit">
+            <span class="eyebrow">Free, no obligation</span>
+            <h2 style="font-size:1.6rem">Request a Free Audit</h2>
+            <p class="muted">Find out how visible your business really is. We’ll check:</p>
+            <ul class="check-list">
+              <li>How you rank on Google for key searches</li>
+              <li>What ChatGPT, Gemini and Perplexity say about you</li>
+              <li>Technical issues holding your website back</li>
+              <li>The quick wins we’d tackle first</li>
+            </ul>
+            <p style="margin-top:20px"><a class="btn btn--block" href="#contact-form" data-audit>Request My Free Audit</a></p>
+            <p class="muted mb-0" style="font-size:.875rem">Choose “Free SEO &amp; GEO audit” in the form and include your website address.</p>
+          </div>
+          <div class="card reveal">
+            <h2 style="font-size:1.125rem">Other ways to reach us</h2>
+            <ul class="contact-list">
+              <li><span>Email</span><a href="mailto:digitalsolutions@reanel.co.uk">digitalsolutions@reanel.co.uk</a></li>
+              <li><span>WhatsApp</span><a href="https://wa.me/447850033541?text=Hi%20Reanel%2C%20I%27d%20like%20to%20ask%20about%20your%20services" target="_blank" rel="noopener">07850 033541</a></li>
+              <li><span>Hours</span>Monday–Friday, 9am–5:30pm</li>
+              <li><span>Location</span>Harrogate, North Yorkshire. Happy to meet in person locally, and working with businesses UK-wide.</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>

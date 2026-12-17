@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Willow House | Boutique Hotel in Harrogate</title>
+  <meta name="description" content="The Willow House is a twelve-room boutique hotel in Harrogate, moments from Valley Gardens. Calm rooms, seasonal breakfasts and the best rates when you book direct.">
+  <!-- Concept site built by Reanel Digital Solutions for the portfolio. Not a real hotel, so keep it out of search results. -->
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#f6f1e9">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%233d4f42'/%3E%3Cpath d='M16 6c-5 6-5 14 0 20 5-6 5-14 0-20z' fill='%23e8dfcf'/%3E%3C/svg%3E">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Hotel",
+    "name": "The Willow House",
+    "description": "A twelve-room boutique hotel in Harrogate, moments from Valley Gardens.",
+    "address": { "@type": "PostalAddress", "addressLocality": "Harrogate", "addressRegion": "North Yorkshire", "addressCountry": "GB" },
+    "telephone": "+44 1632 960184",
+    "numberOfRooms": 12,
+    "checkinTime": "15:00",
+    "checkoutTime": "11:00",
+    "petsAllowed": true,
+    "priceRange": "££",
+    "amenityFeature": [
+      { "@type": "LocationFeatureSpecification", "name": "Free Wi-Fi", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Breakfast included", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Garden", "value": true }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --cream: #f6f1e9;
+      --paper: #fbf8f3;
+      --sand: #e8dfcf;
+      --sage: #3d4f42;
+      --sage-2: #5d7262;
+      --moss: #8a9a7b;
+      --ink: #26302a;
+      --muted: #5f6a62;
+      --line: rgba(38, 48, 42, .14);
+      --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+      --sans: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      --radius: 10px;
+      --max: 1180px;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition: none !important; animation: none !important; } }
+    body { margin: 0; background: var(--cream); color: var(--ink); font: 400 1rem/1.65 var(--sans); -webkit-font-smoothing: antialiased; }
+    img, svg { display: block; max-width: 100%; }
+    a { color: inherit; }
+    h1, h2, h3 { font-family: var(--serif); font-weight: 400; line-height: 1.12; letter-spacing: -0.01em; margin: 0 0 .5em; }
+    h1 { font-size: clamp(2.6rem, 7vw, 5rem); }
+    h2 { font-size: clamp(2rem, 4.5vw, 3rem); }
+    h3 { font-size: 1.5rem; }
+    p { margin: 0 0 1em; }
+    .container { width: min(100% - 40px, var(--max)); margin-inline: auto; }
+    .eyebrow { font-size: .75rem; letter-spacing: .18em; text-transform: uppercase; color: var(--sage-2); margin-bottom: 14px; font-weight: 600; }
+    .muted { color: var(--muted); }
+    .skip { position: absolute; left: -9999px; }
+    .skip:focus { left: 16px; top: 16px; z-index: 300; background: var(--sage); color: #fff; padding: 10px 16px; border-radius: 6px; }
+    :focus-visible { outline: 2px solid var(--sage); outline-offset: 3px; }
+
+    /* Demo ribbon (Reanel portfolio) */
+    .demo-bar { background: var(--ink); color: #e9e6df; font-size: .8125rem; text-align: center; padding: 8px 16px; }
+    .demo-bar a { color: #fff; font-weight: 600; }
+
+    /* Buttons */
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 14px 26px; border-radius: 999px; border: 1px solid var(--sage); background: var(--sage); color: var(--cream); font: 600 .9375rem var(--sans); text-decoration: none; cursor: pointer; transition: background .2s, color .2s; }
+    .btn:hover { background: transparent; color: var(--sage); }
+    .btn--ghost { background: transparent; color: var(--sage); }
+    .btn--ghost:hover { background: var(--sage); color: var(--cream); }
+    .btn--light { background: var(--cream); color: var(--sage); border-color: var(--cream); }
+    .btn--light:hover { background: transparent; color: var(--cream); }
+
+    /* Header */
+    .header { position: sticky; top: 0; z-index: 100; border-bottom: 1px solid var(--line); }
+    /* Blur on its own layer, so it doesn't trap the fixed mobile menu inside the header */
+    .header::before { content: ""; position: absolute; inset: 0; z-index: -1; background: rgba(246, 241, 233, .92); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); }
+    .header .container { display: flex; align-items: center; justify-content: space-between; height: 72px; }
+    .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-family: var(--serif); font-size: 1.375rem; color: var(--sage); }
+    .brand svg { width: 26px; height: 26px; }
+    .nav ul { list-style: none; margin: 0; padding: 0; display: flex; align-items: center; gap: 30px; }
+    .nav a { text-decoration: none; font-size: .9375rem; color: var(--ink); }
+    .nav a:not(.btn):hover { color: var(--sage-2); }
+    .nav .btn { padding: 10px 20px; color: var(--cream); }
+    .nav .btn:hover { color: var(--sage); }
+    .menu-btn { display: none; width: 44px; height: 44px; border: 1px solid var(--line); border-radius: 50%; background: transparent; cursor: pointer; }
+    .menu-btn span, .menu-btn span::before, .menu-btn span::after { display: block; width: 18px; height: 1.5px; background: var(--ink); margin: auto; position: relative; transition: transform .2s; content: ""; }
+    .menu-btn span::before { position: absolute; top: -6px; }
+    .menu-btn span::after { position: absolute; top: 6px; }
+    .menu-btn[aria-expanded="true"] span { background: transparent; }
+    .menu-btn[aria-expanded="true"] span::before { transform: translateY(6px) rotate(45deg); }
+    .menu-btn[aria-expanded="true"] span::after { transform: translateY(-6px) rotate(-45deg); }
+    @media (max-width: 900px) {
+      .menu-btn { display: block; }
+      .nav { position: fixed; inset: 72px 0 0; background: var(--cream); padding: 24px 20px; visibility: hidden; opacity: 0; transition: opacity .2s, visibility .2s; }
+      .nav.open { visibility: visible; opacity: 1; }
+      .nav ul { flex-direction: column; align-items: stretch; gap: 0; }
+      .nav li a:not(.btn) { display: block; padding: 16px 0; border-bottom: 1px solid var(--line); font-family: var(--serif); font-size: 1.5rem; }
+      .nav .btn { margin-top: 24px; width: 100%; padding: 16px; }
+      body.menu-open { overflow: hidden; }
+    }
+
+    /* "Photography" panels: art-directed colour fields until real photos are added */
+    .photo { position: relative; overflow: hidden; border-radius: var(--radius); background: linear-gradient(160deg, #a9b59b, #5d7262 70%, #3d4f42); }
+    .photo::after { content: ""; position: absolute; inset: 0; background: radial-gradient(120% 80% at 80% 10%, rgba(255, 244, 220, .55), transparent 55%); }
+    .photo svg { position: absolute; inset: auto 0 0 0; width: 100%; height: auto; opacity: .9; }
+    .photo--warm { background: linear-gradient(160deg, #e9d8bd, #c9a77c 60%, #8c6b47); }
+    .photo--dusk { background: linear-gradient(170deg, #c7c2d6, #8b8aa8 55%, #4b4d66); }
+    .photo--stone { background: linear-gradient(160deg, #ece6da, #c9bfae 60%, #8d8473); }
+    .photo-label { position: absolute; left: 16px; bottom: 14px; z-index: 2; font-size: .75rem; letter-spacing: .12em; text-transform: uppercase; color: rgba(255, 255, 255, .9); }
+
+    /* Hero */
+    .hero { padding: clamp(40px, 7vw, 80px) 0 0; }
+    .hero-grid { display: grid; gap: 40px; align-items: end; }
+    @media (min-width: 960px) { .hero-grid { grid-template-columns: 1.05fr 1fr; } }
+    .hero h1 em { font-style: italic; color: var(--sage-2); }
+    .hero p.lead { font-size: 1.125rem; max-width: 34em; color: var(--muted); }
+    .hero .photo { aspect-ratio: 4 / 5; max-height: 620px; width: 100%; }
+    @media (max-width: 959px) { .hero .photo { aspect-ratio: 16 / 10; } }
+
+    /* Booking bar */
+    .booking { margin-top: clamp(28px, 5vw, 56px); background: var(--paper); border: 1px solid var(--line); border-radius: 16px; padding: 20px; display: grid; gap: 14px; box-shadow: 0 20px 50px -30px rgba(38, 48, 42, .35); }
+    @media (min-width: 760px) { .booking { grid-template-columns: repeat(3, 1fr) auto; align-items: end; } }
+    .field label { display: block; font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin-bottom: 6px; font-weight: 600; }
+    .field input, .field select, .field textarea { width: 100%; font: inherit; color: var(--ink); background: var(--cream); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; }
+    .booking-note { grid-column: 1 / -1; margin: 0; font-size: .875rem; color: var(--sage); min-height: 1.2em; }
+
+    section { padding: clamp(64px, 10vw, 120px) 0; }
+    .intro { display: grid; gap: 32px; }
+    @media (min-width: 900px) { .intro { grid-template-columns: 1fr 1fr; gap: 80px; } }
+    .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 32px; border-top: 1px solid var(--line); padding-top: 24px; }
+    .stats strong { display: block; font-family: var(--serif); font-size: 2.25rem; font-weight: 400; color: var(--sage); }
+    .stats span { font-size: .875rem; color: var(--muted); }
+
+    /* Rooms */
+    .rooms { background: var(--paper); }
+    .section-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 16px 40px; margin-bottom: 44px; }
+    .section-head p { max-width: 30em; margin: 0; }
+    .room-grid { display: grid; gap: 28px; }
+    @media (min-width: 760px) { .room-grid { grid-template-columns: repeat(3, 1fr); } }
+    .room .photo { aspect-ratio: 4 / 3; margin-bottom: 20px; }
+    .room h3 { margin-bottom: 6px; }
+    .room .price { font-size: .9375rem; color: var(--sage-2); margin-bottom: 12px; }
+    .room ul { list-style: none; padding: 0; margin: 0 0 18px; display: flex; flex-wrap: wrap; gap: 8px; }
+    .room li { font-size: .8125rem; border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; color: var(--muted); }
+    .text-link { font-weight: 600; color: var(--sage); text-decoration: none; border-bottom: 1px solid currentColor; padding-bottom: 2px; }
+
+    /* Split sections */
+    .split { display: grid; gap: 40px; align-items: center; }
+    @media (min-width: 900px) { .split { grid-template-columns: 1fr 1fr; gap: 80px; } .split--flip .photo { order: 2; } }
+    .split .photo { aspect-ratio: 5 / 4; }
+    .list-tick { list-style: none; padding: 0; margin: 0 0 28px; }
+    .list-tick li { padding: 10px 0 10px 30px; border-bottom: 1px solid var(--line); position: relative; }
+    .list-tick li::before { content: ""; position: absolute; left: 2px; top: 17px; width: 12px; height: 12px; border-radius: 50% 0; background: var(--moss); transform: rotate(45deg); }
+
+    /* Reviews */
+    .reviews { background: var(--sage); color: var(--cream); }
+    .reviews .eyebrow { color: var(--sand); }
+    .review-grid { display: grid; gap: 24px; margin-top: 40px; }
+    @media (min-width: 860px) { .review-grid { grid-template-columns: repeat(3, 1fr); } }
+    .review { border: 1px solid rgba(246, 241, 233, .22); border-radius: var(--radius); padding: 28px; margin: 0; }
+    .review blockquote { margin: 0 0 18px; font-family: var(--serif); font-size: 1.25rem; line-height: 1.45; }
+    .review figcaption { font-size: .875rem; color: var(--sand); }
+    .stars { color: #e9cf8f; letter-spacing: 3px; margin-bottom: 14px; }
+
+    /* Location + FAQ */
+    .faq details { border-bottom: 1px solid var(--line); padding: 18px 0; }
+    .faq summary { cursor: pointer; font-family: var(--serif); font-size: 1.25rem; list-style: none; display: flex; justify-content: space-between; gap: 16px; }
+    .faq summary::-webkit-details-marker { display: none; }
+    .faq summary::after { content: "+"; color: var(--sage-2); font-family: var(--sans); }
+    .faq details[open] summary::after { content: "–"; }
+    .faq details p { margin: 12px 0 0; color: var(--muted); }
+    .map { aspect-ratio: 4 / 3; border-radius: var(--radius); background: var(--sand); position: relative; overflow: hidden; }
+    .map svg { width: 100%; height: 100%; }
+
+    /* CTA */
+    .cta { text-align: center; background: linear-gradient(160deg, #4a5d4f, #2e3b32); color: var(--cream); border-radius: 20px; padding: clamp(48px, 8vw, 88px) 24px; }
+    .cta p { color: var(--sand); max-width: 34em; margin: 0 auto 28px; }
+
+    /* Footer */
+    footer { border-top: 1px solid var(--line); padding: 56px 0 40px; font-size: .9375rem; }
+    .foot-grid { display: grid; gap: 32px; }
+    @media (min-width: 760px) { .foot-grid { grid-template-columns: 1.4fr 1fr 1fr; } }
+    footer h2 { font-size: 1rem; font-family: var(--sans); font-weight: 600; margin-bottom: 12px; }
+    footer ul { list-style: none; margin: 0; padding: 0; }
+    footer li { margin-bottom: 6px; }
+    footer a { color: var(--muted); text-decoration: none; }
+    footer a:hover { color: var(--sage); }
+    .foot-bottom { margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; color: var(--muted); font-size: .8125rem; }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="demo-bar">Concept website designed and built by Reanel Digital Solutions. <a href="../../portfolio.html">Back to portfolio</a></div>
+
+  <header class="header">
+    <div class="container">
+      <a class="brand" href="#top" aria-label="The Willow House, home">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3c-6 7-6 18 0 26 6-8 6-19 0-26z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M16 7v22" stroke="currentColor" stroke-width="1.2"/></svg>
+        The Willow House
+      </a>
+      <button class="menu-btn" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><span></span></button>
+      <nav class="nav" id="nav" aria-label="Main">
+        <ul>
+          <li><a href="#rooms">Rooms</a></li>
+          <li><a href="#dining">Dining</a></li>
+          <li><a href="#experiences">Experiences</a></li>
+          <li><a href="#location">Location</a></li>
+          <li><a class="btn" href="#book">Book your stay</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <p class="eyebrow">Boutique hotel · Harrogate</p>
+            <h1 id="hero-title">A quiet retreat, <em>moments</em> from Valley Gardens.</h1>
+            <p class="lead">Twelve calm, beautifully kept rooms in a restored Victorian townhouse. Slow breakfasts, a walled garden and the best of Harrogate on the doorstep.</p>
+            <a class="btn btn--ghost" href="#rooms">Explore our rooms</a>
+          </div>
+          <div class="photo" role="img" aria-label="The walled garden at The Willow House at golden hour">
+            <svg viewBox="0 0 400 260" aria-hidden="true"><path d="M0 260V170c60-30 120-40 200-20s140 10 200-30v140z" fill="#2e3b32" opacity=".55"/><path d="M0 260v-50c80-20 160-10 240 10s120 5 160-10v50z" fill="#26302a" opacity=".7"/><g stroke="#e8dfcf" stroke-width="1.4" fill="none" opacity=".7"><path d="M300 40c-10 40-30 80-60 120M300 40c0 50-10 100-30 140M300 40c12 46 10 94-4 140M300 40c20 40 34 84 36 130"/></g></svg>
+            <span class="photo-label">The walled garden</span>
+          </div>
+        </div>
+
+        <form class="booking" id="book" aria-label="Check availability" novalidate>
+          <div class="field"><label for="arrive">Arrive</label><input id="arrive" name="arrive" type="date" required></div>
+          <div class="field"><label for="depart">Depart</label><input id="depart" name="depart" type="date" required></div>
+          <div class="field"><label for="guests">Guests</label>
+            <select id="guests" name="guests"><option>1 guest</option><option selected>2 guests</option><option>3 guests</option><option>4 guests</option></select>
+          </div>
+          <button class="btn" type="submit">Check availability</button>
+          <p class="booking-note" role="status" aria-live="polite">Book direct for our best rate and a complimentary drink on arrival.</p>
+        </form>
+      </div>
+    </section>
+
+    <section aria-labelledby="welcome-title">
+      <div class="container intro">
+        <div>
+          <p class="eyebrow">Welcome</p>
+          <h2 id="welcome-title">Small by design, generous by nature.</h2>
+        </div>
+        <div>
+          <p class="muted">The Willow House was built in 1872 as a family home, and it still feels like one. We’ve kept the high ceilings, sash windows and original fireplaces, and added deep beds, rainfall showers and quiet, considered design.</p>
+          <p class="muted">With just twelve rooms, we know every guest by name. Ask us for a table at our favourite restaurant, a walking route through the Stray or the best spot for afternoon tea.</p>
+          <div class="stats">
+            <div><strong>12</strong><span>rooms &amp; suites</span></div>
+            <div><strong>4 min</strong><span>walk to Valley Gardens</span></div>
+            <div><strong>4.9</strong><span>average guest rating</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="rooms" id="rooms" aria-labelledby="rooms-title">
+      <div class="container">
+        <div class="section-head">
+          <div><p class="eyebrow">Stay</p><h2 id="rooms-title">Rooms &amp; suites</h2></div>
+          <p class="muted">Every room includes a cooked or continental breakfast, fast Wi-Fi, Yorkshire tea and coffee, and toiletries made in the Dales.</p>
+        </div>
+        <div class="room-grid">
+          <article class="room">
+            <div class="photo photo--stone" role="img" aria-label="Garden Room with a king-size bed and garden view"><span class="photo-label">Garden Room</span></div>
+            <h3>Garden Room</h3>
+            <p class="price">From £145 per night</p>
+            <ul><li>King bed</li><li>Garden view</li><li>Rainfall shower</li></ul>
+            <a class="text-link" href="#book">Check dates</a>
+          </article>
+          <article class="room">
+            <div class="photo photo--warm" role="img" aria-label="Loft Room with exposed beams and a roll-top bath"><span class="photo-label">Loft Room</span></div>
+            <h3>Loft Room</h3>
+            <p class="price">From £175 per night</p>
+            <ul><li>Super king bed</li><li>Roll-top bath</li><li>Exposed beams</li></ul>
+            <a class="text-link" href="#book">Check dates</a>
+          </article>
+          <article class="room">
+            <div class="photo photo--dusk" role="img" aria-label="Willow Suite with a separate lounge and fireplace"><span class="photo-label">Willow Suite</span></div>
+            <h3>Willow Suite</h3>
+            <p class="price">From £210 per night</p>
+            <ul><li>Separate lounge</li><li>Original fireplace</li><li>Sleeps 4</li></ul>
+            <a class="text-link" href="#book">Check dates</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="dining" aria-labelledby="dining-title">
+      <div class="container split">
+        <div class="photo photo--warm" role="img" aria-label="Breakfast table laid with fresh pastries and coffee by the window"><span class="photo-label">Breakfast room</span></div>
+        <div>
+          <p class="eyebrow">Dining</p>
+          <h2 id="dining-title">Breakfast worth getting up for.</h2>
+          <p class="muted">Served until 10.30am (11am at weekends) in our sunlit breakfast room. Everything is sourced within an hour of Harrogate where we can.</p>
+          <ul class="list-tick">
+            <li>Full Yorkshire breakfast with local sausages and free-range eggs</li>
+            <li>Homemade granola, seasonal fruit and Wensleydale yoghurt</li>
+            <li>Vegetarian, vegan and gluten-free options every day</li>
+          </ul>
+          <a class="btn btn--ghost" href="#book">Book a stay with breakfast</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="experiences" aria-labelledby="exp-title" style="padding-top:0">
+      <div class="container split split--flip">
+        <div class="photo" role="img" aria-label="Path through Valley Gardens in autumn"><span class="photo-label">Valley Gardens</span></div>
+        <div>
+          <p class="eyebrow">Experiences</p>
+          <h2 id="exp-title">Make more of your stay.</h2>
+          <p class="muted">Add a little something to your booking, or ask us on arrival. We’ll take care of the details.</p>
+          <ul class="list-tick">
+            <li>Spa day packages with Harrogate’s historic Turkish Baths</li>
+            <li>Afternoon tea for two in the walled garden</li>
+            <li>Self-guided walks to Knaresborough and the Nidd Gorge</li>
+            <li>Dog-friendly rooms, with a welcome pack for four-legged guests</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews" aria-labelledby="reviews-title">
+      <div class="container">
+        <p class="eyebrow">Guest reviews</p>
+        <h2 id="reviews-title">Kind words from our guests.</h2>
+        <div class="review-grid">
+          <figure class="review"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“The calmest night’s sleep we’ve had in years. Breakfast in the garden was the highlight of our trip.”</blockquote><figcaption>Sarah, stayed in the Garden Room</figcaption></figure>
+          <figure class="review"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“Beautifully restored, spotless and so close to everything. The team booked us a perfect dinner table.”</blockquote><figcaption>James &amp; Priya, stayed in the Willow Suite</figcaption></figure>
+          <figure class="review"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“Our dog was treated like royalty. We’ve already booked again for the autumn.”</blockquote><figcaption>Helen, stayed in the Loft Room</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="location" aria-labelledby="loc-title">
+      <div class="container split">
+        <div>
+          <p class="eyebrow">Location</p>
+          <h2 id="loc-title">In the heart of Harrogate.</h2>
+          <p class="muted">A short walk from the town centre, Valley Gardens and the Royal Pump Room. Harrogate station is ten minutes on foot, and we have six free parking spaces for guests.</p>
+          <div class="faq">
+            <details><summary>What time are check-in and check-out?</summary><p>Check-in is from 3pm and check-out is by 11am. We’re happy to store your bags if you arrive early or want to explore after checking out.</p></details>
+            <details><summary>Do you have parking?</summary><p>Yes, six free spaces on site, available on a first-come basis. There’s also a public car park two minutes away.</p></details>
+            <details><summary>Are dogs welcome?</summary><p>Yes, in our Garden and Loft rooms, for £20 per stay. Let us know when you book and we’ll have a bed and treats ready.</p></details>
+            <details><summary>Why book direct?</summary><p>You’ll always get our best price, free cancellation up to 48 hours before arrival and a complimentary drink on arrival.</p></details>
+          </div>
+        </div>
+        <div class="map" role="img" aria-label="Map showing The Willow House near Valley Gardens and Harrogate town centre">
+          <svg viewBox="0 0 400 300" aria-hidden="true">
+            <rect width="400" height="300" fill="#e8dfcf"/>
+            <path d="M-10 210c80-30 150-20 220-60s120-60 200-70" stroke="#fbf8f3" stroke-width="14" fill="none"/>
+            <path d="M120-10c10 80 20 160 70 320" stroke="#fbf8f3" stroke-width="10" fill="none"/>
+            <path d="M260 310c-10-70-40-140-30-320" stroke="#fbf8f3" stroke-width="8" fill="none"/>
+            <ellipse cx="80" cy="90" rx="70" ry="50" fill="#b9c4a8"/>
+            <text x="80" y="94" text-anchor="middle" font-size="12" fill="#3d4f42" font-family="sans-serif">Valley Gardens</text>
+            <text x="300" y="250" text-anchor="middle" font-size="12" fill="#5f6a62" font-family="sans-serif">Town centre</text>
+            <circle cx="175" cy="150" r="14" fill="#3d4f42"/><circle cx="175" cy="150" r="5" fill="#f6f1e9"/>
+            <text x="175" y="185" text-anchor="middle" font-size="13" fill="#26302a" font-family="Georgia, serif">The Willow House</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="cta-title" style="padding-top:0">
+      <div class="container">
+        <div class="cta">
+          <h2 id="cta-title">Your table by the window is waiting.</h2>
+          <p>Book direct for our best rate, free cancellation up to 48 hours before arrival and a drink on us.</p>
+          <a class="btn btn--light" href="#book">Check availability</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="foot-grid">
+        <div>
+          <a class="brand" href="#top">The Willow House</a>
+          <p class="muted" style="margin-top:12px">A twelve-room boutique hotel in Harrogate, North Yorkshire.</p>
+        </div>
+        <div>
+          <h2>Visit</h2>
+          <ul><li>Harrogate, North Yorkshire</li><li><a href="tel:+441632960184">01632 960184</a></li><li>Reception 7am–10pm</li></ul>
+        </div>
+        <div>
+          <h2>Explore</h2>
+          <ul><li><a href="#rooms">Rooms &amp; suites</a></li><li><a href="#dining">Dining</a></li><li><a href="#experiences">Experiences</a></li><li><a href="#location">Location &amp; FAQs</a></li></ul>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>© <span data-year>2026</span> The Willow House</span>
+        <span>Website by <a href="../../index.html">Reanel Digital Solutions</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var btn = document.querySelector('.menu-btn');
+      var nav = document.getElementById('nav');
+      var header = document.querySelector('.header');
+      function setMenu(open) {
+        // Open the menu right under the header, wherever it is (the demo bar can push it down)
+        if (open) nav.style.top = Math.round(header.getBoundingClientRect().bottom) + 'px';
+        btn.setAttribute('aria-expanded', open);
+        btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+        nav.classList.toggle('open', open);
+        document.body.classList.toggle('menu-open', open);
+      }
+      btn.addEventListener('click', function () { setMenu(btn.getAttribute('aria-expanded') !== 'true'); });
+      nav.addEventListener('click', function (e) { if (e.target.closest('a')) setMenu(false); });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && nav.classList.contains('open')) { setMenu(false); btn.focus(); } });
+
+      // Booking form: default dates and a demo response
+      var form = document.getElementById('book');
+      var arrive = document.getElementById('arrive'), depart = document.getElementById('depart');
+      var note = form.querySelector('.booking-note');
+      function iso(d) { return d.toISOString().slice(0, 10); }
+      var today = new Date(); var tomorrow = new Date(Date.now() + 864e5); var next = new Date(Date.now() + 2 * 864e5);
+      arrive.min = iso(today); arrive.value = iso(tomorrow); depart.min = iso(tomorrow); depart.value = iso(next);
+      arrive.addEventListener('change', function () {
+        var a = new Date(arrive.value); if (isNaN(a)) return;
+        var min = new Date(a.getTime() + 864e5); depart.min = iso(min);
+        if (!depart.value || new Date(depart.value) <= a) depart.value = iso(min);
+      });
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        if (!arrive.value || !depart.value || new Date(depart.value) <= new Date(arrive.value)) {
+          note.textContent = 'Please choose a departure date after your arrival date.'; return;
+        }
+        var nights = Math.round((new Date(depart.value) - new Date(arrive.value)) / 864e5);
+        note.textContent = 'Good news: rooms are available for ' + nights + (nights === 1 ? ' night' : ' nights') + '. (Demo: on the live site this opens the hotel’s booking engine.)';
+      });
+      document.querySelector('[data-year]').textContent = new Date().getFullYear();
+    })();
+  </script>
+</body>
+</html>

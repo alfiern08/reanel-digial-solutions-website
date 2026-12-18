@@ -1,4 +1,6 @@
+
 User-agent: *
 Allow: /
 
-Sitemap: https://www.reanel.co.uk/sitemap.xml
+Sitemap: https://reanel.co.uk/sitemap.xml
+

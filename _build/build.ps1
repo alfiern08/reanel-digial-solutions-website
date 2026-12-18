@@ -34,7 +34,7 @@ foreach ($p in $pages) {
 }
 
 # Sitemap: every built page (home first)
-$base = 'https://www.reanel.co.uk/'
+$base = 'https://reanel.co.uk/'
 $locs = @('index') + @($pages | Where-Object { $_ -ne 'index' -and $noindex -notcontains $_ } | Sort-Object) | ForEach-Object {
   $path = if ($_ -eq 'index') { '' } else { "$_.html" }
   "  <url><loc>$base$path</loc></url>"

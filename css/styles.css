@@ -250,9 +250,9 @@ body.nav-open .site-header::before { background: var(--bg); }
   font-size: .875rem;
 }
 .logo small { font-weight: 400; color: var(--muted); font-size: inherit; }
-.logo-img { height: 30px; width: auto; }
+.logo-img { height: 30px; width: auto; aspect-ratio: 800 / 146; object-fit: cover; }
 @media (min-width: 768px) { .logo-img { height: 36px; } }
-.logo-img.logo-img--footer { height: 44px; }
+.logo-img.logo-img--footer { height: auto; width: 241px; max-width: 100%; }
 .logo { transition: opacity .2s var(--ease); }
 .logo:hover { opacity: .8; }
 

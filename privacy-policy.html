@@ -3,13 +3,32 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- Google Tag Manager -->
-  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-P96R5F9C"></script>
+  <!-- Google Tag Manager, with Consent Mode: nothing is stored until the visitor accepts (see js/consent.js) -->
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied',
+      analytics_storage: 'denied',
+      wait_for_update: 500
+    });
+    try {
+      var consent = JSON.parse(localStorage.getItem('reanel-consent'));
+      if (consent && consent.v === 'granted' && Date.now() - consent.t < 31536000000) {
+        gtag('consent', 'update', {
+          ad_storage: 'granted',
+          ad_user_data: 'granted',
+          ad_personalization: 'granted',
+          analytics_storage: 'granted'
+        });
+      }
+    } catch (e) {}
     gtag('js', new Date());
   </script>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-P96R5F9C"></script>
+  <script src="js/consent.js" defer></script>
   <title>Privacy Policy | Reanel Digital Solutions</title>
   <meta name="description" content="How Reanel Digital Solutions collects, uses and protects your personal information when you visit our website or contact us, and your rights under UK GDPR.">
   <link rel="canonical" href="https://reanel.co.uk/privacy-policy.html">
@@ -79,7 +98,7 @@
         "name": "Privacy Policy",
         "url": "https://reanel.co.uk/privacy-policy.html",
         "inLanguage": "en-GB",
-        "dateModified": "2026-12-14",
+        "dateModified": "2026-12-21",
         "publisher": { "@id": "https://reanel.co.uk/#organization" }
       },
       {
@@ -129,7 +148,7 @@
         </nav>
         <h1>Privacy policy.<br><span class="dim">Plain English, no surprises.</span></h1>
         <p class="lead">This policy explains what personal information we collect when you use our website or get in touch, why we collect it, and what rights you have.</p>
-        <p class="article-meta">Last updated <time datetime="2026-12-14">14 December 2026</time></p>
+        <p class="article-meta">Last updated <time datetime="2026-12-21">21 December 2026</time></p>
       </div>
     </section>
 
@@ -137,7 +156,7 @@
       <div class="container">
         <article class="article">
           <div class="callout">
-            <p><strong>The short version</strong>We only collect the details you choose to send us through our contact form. We use them to reply to you and, if you become a client, to work with you. We don’t sell your data, we don’t use advertising or tracking cookies, and you can ask us to delete your details at any time.</p>
+            <p><strong>The short version</strong>We only collect the details you choose to send us through our contact form. We use them to reply to you and, if you become a client, to work with you. We don’t sell your data, we only use analytics cookies if you agree to them, and you can ask us to delete your details at any time.</p>
           </div>
 
           <h2>Who we are</h2>
@@ -157,12 +176,14 @@
 
           <h3>When you visit our website</h3>
           <p>Like almost every website, our hosting provider automatically records basic technical information when pages are requested, such as your IP address, browser type and the pages visited. This is used to keep the website secure and working properly, and is not used to identify you.</p>
+          <p>If you accept analytics cookies, we also collect information about how you use our website, such as the pages you visit, how long you stay, the device and browser you use, your approximate location (town or region) and how you found us. We use this in summary form to improve the website, not to identify you. See <a href="#cookies">Cookies</a> below.</p>
 
           <h2>How we use your information</h2>
           <ul>
             <li><strong>To reply to your enquiry</strong> and prepare any audit, quote or proposal you ask for.</li>
             <li><strong>To provide our services</strong> if you become a client, including managing your project, invoices and records.</li>
             <li><strong>To keep our website secure</strong> and fix problems.</li>
+            <li><strong>To understand how our website is used</strong> and improve it, if you accept analytics cookies.</li>
           </ul>
           <p>We won’t add you to a mailing list or send you marketing emails unless you’ve clearly asked us to, and you can unsubscribe at any time.</p>
 
@@ -172,7 +193,7 @@
             <li><strong>Taking steps before a contract, and performing a contract:</strong> when you ask us for a quote, audit or proposal, or become a client.</li>
             <li><strong>Legitimate interests:</strong> replying to general enquiries, keeping business records and keeping our website secure, where this doesn’t override your rights.</li>
             <li><strong>Legal obligation:</strong> keeping financial records for tax purposes.</li>
-            <li><strong>Consent:</strong> for any marketing emails you choose to receive.</li>
+            <li><strong>Consent:</strong> for analytics cookies and for any marketing emails you choose to receive. You can withdraw your consent at any time.</li>
           </ul>
 
           <h2>Who we share it with</h2>
@@ -183,13 +204,27 @@
             <li><strong>Our website host,</strong> which stores the website and its technical logs.</li>
             <li><strong>Our email provider,</strong> which stores our emails.</li>
             <li><strong>WhatsApp (Meta),</strong> if you choose to message us there. Those messages are also covered by WhatsApp&rsquo;s own privacy policy.</li>
+            <li><strong>Google,</strong> if you accept analytics cookies. We use Google Tag Manager to manage the tools on our website and Google Analytics to measure how it’s used. Google is based in the United States.</li>
             <li><strong>Our accountant,</strong> for client invoices and financial records.</li>
           </ul>
           <p>Our website also loads its font (Inter) from Google Fonts. To do this, your browser connects to Google’s servers, which receive your IP address. You can read more in <a href="https://policies.google.com/privacy" rel="noopener">Google’s privacy policy</a>.</p>
           <p>Some of these providers may store data outside the UK. Where they do, we make sure appropriate safeguards are in place, such as the UK’s adequacy regulations or approved contract terms.</p>
 
-          <h2>Cookies</h2>
-          <p>Our website doesn’t use cookies for advertising, analytics or tracking, so we don’t need to ask for your consent with a cookie banner. If we ever add tools that use cookies, we’ll update this policy and ask for your consent first where the law requires it.</p>
+          <h2 id="cookies">Cookies</h2>
+          <p>Cookies are small files that websites save on your device. When you first visit our website, we ask whether you’re happy for us to use analytics cookies. We don’t set them unless you click <strong>Accept</strong>, and the website works in exactly the same way if you click <strong>Reject</strong>.</p>
+          <!-- REANEL-TODO: Keep this list in line with the tags you publish in Google Tag Manager. If you add advertising tags (for example Google Ads or Meta Pixel), list them here too. -->
+          <h3>Strictly necessary</h3>
+          <ul>
+            <li><strong>reanel-consent</strong> remembers whether you accepted or rejected analytics cookies, so we don’t ask you on every page. It’s stored in your browser (as “local storage”, which works like a cookie) for 12 months, and then we’ll ask you again. Because it’s needed to respect your choice, it doesn’t require consent.</li>
+          </ul>
+          <h3>Analytics (only if you accept)</h3>
+          <ul>
+            <li><strong>_ga</strong> and <strong>_ga_*</strong> are set by Google Analytics to tell visits apart and measure how our website is used. They last up to two years.</li>
+          </ul>
+          <p>We use Google Tag Manager to load these tools. It uses Google’s Consent Mode, so Google’s tools don’t store cookies on your device unless you’ve accepted.</p>
+          <h3>Changing your mind</h3>
+          <p>You can change your choice at any time using the <strong>Cookie settings</strong> link at the bottom of every page, or the button below. If you withdraw your consent, we’ll delete the analytics cookies we’ve set. You can also block or delete cookies in your browser settings.</p>
+          <p><a class="btn btn--ghost" href="#cookies" data-cookie-settings>Change cookie settings</a></p>
 
           <h2>How long we keep it</h2>
           <ul>
@@ -278,7 +313,7 @@
       </div>
       <div class="footer-bottom">
         <p class="mb-0">&copy; <span data-year>2026</span> Reanel Digital Solutions. All rights reserved.</p>
-        <p class="mb-0"><a href="privacy-policy.html">Privacy policy</a> · <a href="terms-and-conditions.html">Terms</a> · SEO · GEO · Website Development · Harrogate</p>
+        <p class="mb-0"><a href="privacy-policy.html">Privacy policy</a> · <a href="terms-and-conditions.html">Terms</a> · <a href="privacy-policy.html#cookies" data-cookie-settings>Cookie settings</a> · SEO · GEO · Website Development · Harrogate</p>
       </div>
     </div>
   </footer>

@@ -3,13 +3,32 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- Google Tag Manager -->
-  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-P96R5F9C"></script>
+  <!-- Google Tag Manager, with Consent Mode: nothing is stored until the visitor accepts (see js/consent.js) -->
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied',
+      analytics_storage: 'denied',
+      wait_for_update: 500
+    });
+    try {
+      var consent = JSON.parse(localStorage.getItem('reanel-consent'));
+      if (consent && consent.v === 'granted' && Date.now() - consent.t < 31536000000) {
+        gtag('consent', 'update', {
+          ad_storage: 'granted',
+          ad_user_data: 'granted',
+          ad_personalization: 'granted',
+          analytics_storage: 'granted'
+        });
+      }
+    } catch (e) {}
     gtag('js', new Date());
   </script>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-P96R5F9C"></script>
+  <script src="../../js/consent.js" defer></script>
   <title>The Willow House | Boutique Hotel in Harrogate</title>
   <meta name="description" content="The Willow House is a twelve-room boutique hotel in Harrogate, moments from Valley Gardens. Calm rooms, seasonal breakfasts and the best rates when you book direct.">
   <!-- Concept site built by Reanel Digital Solutions for the portfolio. Not a real hotel, so keep it out of search results. -->

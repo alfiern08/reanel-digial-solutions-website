@@ -3,13 +3,32 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- Google Tag Manager -->
-  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-P96R5F9C"></script>
+  <!-- Google Tag Manager, with Consent Mode: nothing is stored until the visitor accepts (see js/consent.js) -->
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied',
+      analytics_storage: 'denied',
+      wait_for_update: 500
+    });
+    try {
+      var consent = JSON.parse(localStorage.getItem('reanel-consent'));
+      if (consent && consent.v === 'granted' && Date.now() - consent.t < 31536000000) {
+        gtag('consent', 'update', {
+          ad_storage: 'granted',
+          ad_user_data: 'granted',
+          ad_personalization: 'granted',
+          analytics_storage: 'granted'
+        });
+      }
+    } catch (e) {}
     gtag('js', new Date());
   </script>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-P96R5F9C"></script>
+  <script src="js/consent.js" defer></script>
   <title>SEO Knaresborough | Local SEO &amp; GEO Services | Reanel Digital</title>
   <meta name="description" content="Looking for SEO in Knaresborough? Reanel Digital Solutions helps local businesses improve Google visibility, local search performance and visibility across AI-powered search.">
   <link rel="canonical" href="https://reanel.co.uk/seo-knaresborough.html">
@@ -324,7 +343,7 @@
       </div>
       <div class="footer-bottom">
         <p class="mb-0">&copy; <span data-year>2026</span> Reanel Digital Solutions. All rights reserved.</p>
-        <p class="mb-0"><a href="privacy-policy.html">Privacy policy</a> · <a href="terms-and-conditions.html">Terms</a> · SEO · GEO · Website Development · Harrogate</p>
+        <p class="mb-0"><a href="privacy-policy.html">Privacy policy</a> · <a href="terms-and-conditions.html">Terms</a> · <a href="privacy-policy.html#cookies" data-cookie-settings>Cookie settings</a> · SEO · GEO · Website Development · Harrogate</p>
       </div>
     </div>
   </footer>

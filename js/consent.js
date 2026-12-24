@@ -10,7 +10,7 @@
   var MAX_AGE = 365 * 24 * 60 * 60 * 1000;
   var script = document.currentScript;
   var root = script && script.src ? new URL("../", script.src) : new URL("/", location.href);
-  var policyUrl = new URL("privacy-policy.html#cookies", root).href;
+  var policyUrl = new URL("privacy-policy#cookies", root).href;
   var banner = null;
   var lastFocus = null;
 
